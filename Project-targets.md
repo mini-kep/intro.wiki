@@ -15,3 +15,7 @@ New APIs:
 - [ ] dataset API - load several time series
 - [ ] Excel files delivered by ```xl``` finaliser
 - [ ] chart API with ```spline``` and ```chart``` finaliser
+
+Viewing:
+- make a dashboard for macroeconomic indicators 
+- view a dashboard on a smartphone / get notifications 
