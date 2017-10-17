@@ -6,11 +6,8 @@ Use cases:
 - [ ] inflation
 - [ ] fx
 - [ ] bank provisions model
-
-Time series API:  
-- [ ] listing of allowed API calls based on database contents  
   
-Advanced level :
+Advanced content:
 - [ ] seasonally adjusted time series as ```/sa:<method>``` 
 - [ ] forecasts as ```/forecast:<version>/2025```
 
